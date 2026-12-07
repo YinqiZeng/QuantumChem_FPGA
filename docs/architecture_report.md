@@ -85,12 +85,14 @@ The testbench compares the hardware to this model at every RAM write.
 
 ```
 Host PC  --UART-->  uart_protocol  -->  gcn_core
-                                          |-- graph_normalize  (degrees, CSR table, edge coefficients)
-                                          |-- dense_engine     (projections and MLP)
-                                          |-- gcn_aggregate    (neighbour sums)
-                                          |-- mean_pool        (graph average)
-                                          |-- scalar_head      (final 64 -> 1)
-                                          '-- feature RAM A, feature RAM B (ping-pong)
+
+gcn_core
+  |-- graph_normalize   degrees, CSR edge table, edge coefficients
+  |-- dense_engine      projections and MLP
+  |-- gcn_aggregate     neighbour sums
+  |-- mean_pool         graph average
+  |-- scalar_head       final 64 -> 1
+  '-- feature RAM A and feature RAM B (ping-pong)
 ```
 
 The host turns a SMILES string into a graph.

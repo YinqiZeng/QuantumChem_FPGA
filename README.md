@@ -16,14 +16,14 @@ All four run at 100 MHz on a Digilent Nexys A7-100T (Artix-7 xc7a100tcsg324-1).
 They use the same model file and host protocol, and they give bit-identical predictions.
 On the 13,058-molecule test split, the board matches the float model: MAE 0.00655, Pearson r 0.951.
 
-The full write-up is in [docs/architecture_report.md](docs/architecture_report.md).
+The full write-up is in [docs/architecture_report.md](docs/architecture_report.md) ([Word](docs/architecture_report.docx), [PDF](docs/architecture_report.pdf)).
 
 ## Repository layout
 
 ```
 QuantumChem_FPGA/
 ├── docs/
-│   ├── architecture_report.md      Report on the four designs
+│   ├── architecture_report.md      Report on the four designs (also .docx and .pdf)
 │   └── presentation/               8-minute talk: speaker script and link to the slides
 ├── software/                       Python: training, host driver, prediction
 │   ├── gcn_train_property.py       Trains the GCN (ArenaISCGCN) on a QuantumChem-200K CSV
