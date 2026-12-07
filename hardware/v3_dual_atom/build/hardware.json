@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "hidden": 128,
+  "head_hidden": 64,
+  "lanes": 8,
+  "scalar_lanes": 4,
+  "max_nodes": 256,
+  "max_edges": 1024,
+  "act_bits": 16,
+  "act_frac": 8,
+  "weight_bits": 16,
+  "weight_frac": 12,
+  "coeff_frac": 14
+}

@@ -1,0 +1,6 @@
+numpy>=2.1
+pandas>=2.2
+torch>=2.9
+torch-geometric>=2.7
+rdkit>=2025.3
+pyserial>=3.5

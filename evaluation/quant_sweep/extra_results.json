@@ -1,0 +1,50 @@
+[
+  {
+    "name": "W8A16 chan, L1 kept 16-bit",
+    "mae": 0.006549063839059494,
+    "rmse": 0.009376587868446586,
+    "pearson_r": 0.9511063710245,
+    "saturated_values": 0,
+    "max_abs_diff_vs_W16A16": 0.014204699499028278
+  },
+  {
+    "name": "W8A16 chan, only L2+L3 at 8-bit",
+    "mae": 0.006545337474965575,
+    "rmse": 0.009376110984219432,
+    "pearson_r": 0.951100352228742,
+    "saturated_values": 0,
+    "max_abs_diff_vs_W16A16": 0.014324066721709189
+  },
+  {
+    "name": "W8A16 pow2, only L2+L3 at 8-bit",
+    "mae": 0.007086687992871371,
+    "rmse": 0.010119796322407087,
+    "pearson_r": 0.9435181913835501,
+    "saturated_values": 0,
+    "max_abs_diff_vs_W16A16": 0.030199907338270215
+  },
+  {
+    "name": "W8A12 chan",
+    "mae": 0.0067198941968790735,
+    "rmse": 0.00957284024895527,
+    "pearson_r": 0.9491625968454396,
+    "saturated_values": 40,
+    "max_abs_diff_vs_W16A16": 0.05478955521053766
+  },
+  {
+    "name": "W8A8 chan",
+    "mae": 0.007176768117826301,
+    "rmse": 0.010336920237457269,
+    "pearson_r": 0.9412305140524065,
+    "saturated_values": 42,
+    "max_abs_diff_vs_W16A16": 0.05455082076517584
+  },
+  {
+    "name": "W6A16 chan, L1 kept 16-bit",
+    "mae": 0.00710323692408024,
+    "rmse": 0.010074365934663824,
+    "pearson_r": 0.9435305410674699,
+    "saturated_values": 0,
+    "max_abs_diff_vs_W16A16": 0.05120853853011037
+  }
+]

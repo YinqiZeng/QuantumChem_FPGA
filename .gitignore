@@ -1,0 +1,30 @@
+# Data (get QuantumChem-200K separately)
+data/*
+!data/README.md
+model/**/train.csv
+model/**/validation.csv
+model/**/test.csv
+model/**/step_loss.csv
+
+# Vivado outputs and projects
+**/gcn_generated/
+**/vivado/
+.Xil/
+*.jou
+*.log
+!evaluation/**/*.log
+*.pb
+*.wdb
+xsim.dir/
+*.dcp
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+evaluation/quant_sweep/cache.pkl

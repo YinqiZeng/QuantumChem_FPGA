@@ -1,0 +1,1352 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Sat Dec  5 02:00:15 2026
+| Host         : JOHNSONSTARK running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -max_paths 10 -file timing_routed.rpt
+| Design       : nexys_gcn_top
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (2)
+6. checking no_output_delay (1)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (2)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 2 input ports with no input delay but user has a false path constraint. (MEDIUM)
+
+
+6. checking no_output_delay (1)
+-------------------------------
+ There are 0 ports with no output delay specified.
+
+ There is 1 port with no output delay but user has a false path constraint (MEDIUM)
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      0.042        0.000                      0                15653        0.115        0.000                      0                15653        3.750        0.000                       0                  3033  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock        Waveform(ns)       Period(ns)      Frequency(MHz)
+-----        ------------       ----------      --------------
+board_clock  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+board_clock         0.042        0.000                      0                15653        0.115        0.000                      0                15653        3.750        0.000                       0                  3033  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  board_clock
+  To Clock:  board_clock
+
+Setup :            0  Failing Endpoints,  Worst Slack        0.042ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.115ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        3.750ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.042ns  (required time - arrival time)
+  Source:                 core/weight_ram/bank[44].memory_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/scalar/compute[0].mac/acc_reg/B[1]
+                            (rising edge-triggered cell DSP48E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (board_clock rise@10.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        5.897ns  (logic 2.880ns (48.841%)  route 3.017ns (51.159%))
+  Logic Levels:           3  (LUT6=1 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.295ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.007ns = ( 15.007 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.489ns
+    Clock Pessimism Removal (CPR):    0.187ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           2.025     3.506    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.602 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.887     5.489    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X2Y12         RAMB18E1                                     r  core/weight_ram/bank[44].memory_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB18_X2Y12         RAMB18E1 (Prop_ramb18e1_CLKBWRCLK_DOBDO[1])
+                                                      2.454     7.943 r  core/weight_ram/bank[44].memory_reg/DOBDO[1]
+                         net (fo=2, routed)           1.649     9.592    core/weight_row[705]
+    SLICE_X62Y42         LUT6 (Prop_lut6_I3_O)        0.124     9.716 r  core/acc_reg_i_126__2/O
+                         net (fo=1, routed)           0.000     9.716    core/acc_reg_i_126__2_n_0
+    SLICE_X62Y42         MUXF7 (Prop_muxf7_I1_O)      0.214     9.930 r  core/acc_reg_i_64/O
+                         net (fo=1, routed)           0.000     9.930    core/weight_ram/acc_reg_3
+    SLICE_X62Y42         MUXF8 (Prop_muxf8_I1_O)      0.088    10.018 r  core/weight_ram/compute[0].mac/acc_reg_i_16/O
+                         net (fo=1, routed)           1.368    11.386    core/scalar/compute[0].mac/B[1]
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/B[1]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                     10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.920    13.331    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.422 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.585    15.007    core/scalar/compute[0].mac/clk100mhz_IBUF_BUFG
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/CLK
+                         clock pessimism              0.187    15.194    
+                         clock uncertainty           -0.035    15.159    
+    DSP48_X1Y27          DSP48E1 (Setup_dsp48e1_CLK_B[1])
+                                                     -3.731    11.428    core/scalar/compute[0].mac/acc_reg
+  -------------------------------------------------------------------
+                         required time                         11.428    
+                         arrival time                         -11.386    
+  -------------------------------------------------------------------
+                         slack                                  0.042    
+
+Slack (MET) :             0.076ns  (required time - arrival time)
+  Source:                 core/weight_ram/bank[4].memory_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/scalar/compute[0].mac/acc_reg/B[14]
+                            (rising edge-triggered cell DSP48E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (board_clock rise@10.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        5.866ns  (logic 2.875ns (49.012%)  route 2.991ns (50.988%))
+  Logic Levels:           3  (LUT6=1 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.292ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.007ns = ( 15.007 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.486ns
+    Clock Pessimism Removal (CPR):    0.187ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           2.025     3.506    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.602 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.884     5.486    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X2Y9          RAMB18E1                                     r  core/weight_ram/bank[4].memory_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB18_X2Y9          RAMB18E1 (Prop_ramb18e1_CLKBWRCLK_DOBDO[14])
+                                                      2.454     7.940 r  core/weight_ram/bank[4].memory_reg/DOBDO[14]
+                         net (fo=2, routed)           1.648     9.588    core/weight_row[78]
+    SLICE_X62Y47         LUT6 (Prop_lut6_I5_O)        0.124     9.712 r  core/acc_reg_i_73__2/O
+                         net (fo=1, routed)           0.000     9.712    core/acc_reg_i_73__2_n_0
+    SLICE_X62Y47         MUXF7 (Prop_muxf7_I0_O)      0.209     9.921 r  core/acc_reg_i_38/O
+                         net (fo=1, routed)           0.000     9.921    core/weight_ram/acc_reg_29
+    SLICE_X62Y47         MUXF8 (Prop_muxf8_I1_O)      0.088    10.009 r  core/weight_ram/compute[0].mac/acc_reg_i_3/O
+                         net (fo=1, routed)           1.343    11.352    core/scalar/compute[0].mac/B[14]
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/B[14]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                     10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.920    13.331    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.422 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.585    15.007    core/scalar/compute[0].mac/clk100mhz_IBUF_BUFG
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/CLK
+                         clock pessimism              0.187    15.194    
+                         clock uncertainty           -0.035    15.159    
+    DSP48_X1Y27          DSP48E1 (Setup_dsp48e1_CLK_B[14])
+                                                     -3.731    11.428    core/scalar/compute[0].mac/acc_reg
+  -------------------------------------------------------------------
+                         required time                         11.428    
+                         arrival time                         -11.352    
+  -------------------------------------------------------------------
+                         slack                                  0.076    
+
+Slack (MET) :             0.139ns  (required time - arrival time)
+  Source:                 core/weight_ram/bank[0].memory_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/scalar/compute[0].mac/acc_reg/B[13]
+                            (rising edge-triggered cell DSP48E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (board_clock rise@10.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        5.857ns  (logic 2.917ns (49.805%)  route 2.940ns (50.195%))
+  Logic Levels:           3  (LUT6=1 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.238ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.007ns = ( 15.007 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.432ns
+    Clock Pessimism Removal (CPR):    0.187ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           2.025     3.506    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.602 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.830     5.432    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X1Y10         RAMB18E1                                     r  core/weight_ram/bank[0].memory_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB18_X1Y10         RAMB18E1 (Prop_ramb18e1_CLKBWRCLK_DOBDO[13])
+                                                      2.454     7.886 r  core/weight_ram/bank[0].memory_reg/DOBDO[13]
+                         net (fo=2, routed)           1.582     9.468    core/weight_row[13]
+    SLICE_X62Y44         LUT6 (Prop_lut6_I5_O)        0.124     9.592 r  core/acc_reg_i_75/O
+                         net (fo=1, routed)           0.000     9.592    core/acc_reg_i_75_n_0
+    SLICE_X62Y44         MUXF7 (Prop_muxf7_I0_O)      0.241     9.833 r  core/acc_reg_i_39/O
+                         net (fo=1, routed)           0.000     9.833    core/weight_ram/acc_reg_26
+    SLICE_X62Y44         MUXF8 (Prop_muxf8_I0_O)      0.098     9.931 r  core/weight_ram/compute[0].mac/acc_reg_i_4/O
+                         net (fo=1, routed)           1.358    11.289    core/scalar/compute[0].mac/B[13]
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/B[13]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                     10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.920    13.331    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.422 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.585    15.007    core/scalar/compute[0].mac/clk100mhz_IBUF_BUFG
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/CLK
+                         clock pessimism              0.187    15.194    
+                         clock uncertainty           -0.035    15.159    
+    DSP48_X1Y27          DSP48E1 (Setup_dsp48e1_CLK_B[13])
+                                                     -3.731    11.428    core/scalar/compute[0].mac/acc_reg
+  -------------------------------------------------------------------
+                         required time                         11.428    
+                         arrival time                         -11.289    
+  -------------------------------------------------------------------
+                         slack                                  0.139    
+
+Slack (MET) :             0.171ns  (required time - arrival time)
+  Source:                 protocol/low_byte_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/weight_ram/bank[25].memory_reg/DIADI[1]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (board_clock rise@10.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        9.629ns  (logic 0.456ns (4.735%)  route 9.173ns (95.265%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.077ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.131ns = ( 15.131 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.241ns
+    Clock Pessimism Removal (CPR):    0.187ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           2.025     3.506    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.602 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.638     5.241    protocol/clk100mhz_IBUF_BUFG
+    SLICE_X13Y66         FDRE                                         r  protocol/low_byte_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X13Y66         FDRE (Prop_fdre_C_Q)         0.456     5.697 r  protocol/low_byte_reg[1]/Q
+                         net (fo=86, routed)          9.173    14.870    core/weight_ram/wdata[27]
+    RAMB18_X1Y6          RAMB18E1                                     r  core/weight_ram/bank[25].memory_reg/DIADI[1]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                     10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.920    13.331    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.422 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.708    15.131    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X1Y6          RAMB18E1                                     r  core/weight_ram/bank[25].memory_reg/CLKARDCLK
+                         clock pessimism              0.187    15.318    
+                         clock uncertainty           -0.035    15.282    
+    RAMB18_X1Y6          RAMB18E1 (Setup_ramb18e1_CLKARDCLK_DIADI[1])
+                                                     -0.241    15.041    core/weight_ram/bank[25].memory_reg
+  -------------------------------------------------------------------
+                         required time                         15.041    
+                         arrival time                         -14.870    
+  -------------------------------------------------------------------
+                         slack                                  0.171    
+
+Slack (MET) :             0.183ns  (required time - arrival time)
+  Source:                 protocol/low_byte_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/weight_ram/bank[61].memory_reg/DIADI[2]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (board_clock rise@10.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        9.627ns  (logic 0.456ns (4.737%)  route 9.171ns (95.263%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.086ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.136ns = ( 15.136 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.237ns
+    Clock Pessimism Removal (CPR):    0.187ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           2.025     3.506    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.602 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.634     5.237    protocol/clk100mhz_IBUF_BUFG
+    SLICE_X13Y69         FDRE                                         r  protocol/low_byte_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X13Y69         FDRE (Prop_fdre_C_Q)         0.456     5.693 r  protocol/low_byte_reg[2]/Q
+                         net (fo=86, routed)          9.171    14.864    core/weight_ram/wdata[28]
+    RAMB18_X1Y5          RAMB18E1                                     r  core/weight_ram/bank[61].memory_reg/DIADI[2]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                     10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.920    13.331    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.422 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.713    15.136    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X1Y5          RAMB18E1                                     r  core/weight_ram/bank[61].memory_reg/CLKARDCLK
+                         clock pessimism              0.187    15.323    
+                         clock uncertainty           -0.035    15.287    
+    RAMB18_X1Y5          RAMB18E1 (Setup_ramb18e1_CLKARDCLK_DIADI[2])
+                                                     -0.241    15.046    core/weight_ram/bank[61].memory_reg
+  -------------------------------------------------------------------
+                         required time                         15.046    
+                         arrival time                         -14.864    
+  -------------------------------------------------------------------
+                         slack                                  0.183    
+
+Slack (MET) :             0.205ns  (required time - arrival time)
+  Source:                 protocol/low_byte_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/weight_ram/bank[5].memory_reg/DIADI[1]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (board_clock rise@10.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        9.605ns  (logic 0.456ns (4.747%)  route 9.149ns (95.253%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.086ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.140ns = ( 15.140 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.241ns
+    Clock Pessimism Removal (CPR):    0.187ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           2.025     3.506    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.602 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.638     5.241    protocol/clk100mhz_IBUF_BUFG
+    SLICE_X13Y66         FDRE                                         r  protocol/low_byte_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X13Y66         FDRE (Prop_fdre_C_Q)         0.456     5.697 r  protocol/low_byte_reg[1]/Q
+                         net (fo=86, routed)          9.149    14.846    core/weight_ram/wdata[27]
+    RAMB18_X1Y2          RAMB18E1                                     r  core/weight_ram/bank[5].memory_reg/DIADI[1]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                     10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.920    13.331    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.422 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.717    15.140    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X1Y2          RAMB18E1                                     r  core/weight_ram/bank[5].memory_reg/CLKARDCLK
+                         clock pessimism              0.187    15.327    
+                         clock uncertainty           -0.035    15.291    
+    RAMB18_X1Y2          RAMB18E1 (Setup_ramb18e1_CLKARDCLK_DIADI[1])
+                                                     -0.241    15.050    core/weight_ram/bank[5].memory_reg
+  -------------------------------------------------------------------
+                         required time                         15.050    
+                         arrival time                         -14.846    
+  -------------------------------------------------------------------
+                         slack                                  0.205    
+
+Slack (MET) :             0.207ns  (required time - arrival time)
+  Source:                 protocol/low_byte_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/weight_ram/bank[33].memory_reg/DIADI[1]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (board_clock rise@10.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        9.650ns  (logic 0.456ns (4.725%)  route 9.194ns (95.275%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.133ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.187ns = ( 15.187 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.241ns
+    Clock Pessimism Removal (CPR):    0.187ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           2.025     3.506    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.602 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.638     5.241    protocol/clk100mhz_IBUF_BUFG
+    SLICE_X13Y66         FDRE                                         r  protocol/low_byte_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X13Y66         FDRE (Prop_fdre_C_Q)         0.456     5.697 r  protocol/low_byte_reg[1]/Q
+                         net (fo=86, routed)          9.194    14.891    core/weight_ram/wdata[27]
+    RAMB18_X2Y4          RAMB18E1                                     r  core/weight_ram/bank[33].memory_reg/DIADI[1]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                     10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.920    13.331    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.422 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.764    15.187    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X2Y4          RAMB18E1                                     r  core/weight_ram/bank[33].memory_reg/CLKARDCLK
+                         clock pessimism              0.187    15.374    
+                         clock uncertainty           -0.035    15.338    
+    RAMB18_X2Y4          RAMB18E1 (Setup_ramb18e1_CLKARDCLK_DIADI[1])
+                                                     -0.241    15.097    core/weight_ram/bank[33].memory_reg
+  -------------------------------------------------------------------
+                         required time                         15.097    
+                         arrival time                         -14.890    
+  -------------------------------------------------------------------
+                         slack                                  0.207    
+
+Slack (MET) :             0.210ns  (required time - arrival time)
+  Source:                 core/weight_ram/bank[4].memory_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/scalar/compute[0].mac/acc_reg/B[11]
+                            (rising edge-triggered cell DSP48E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (board_clock rise@10.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        5.735ns  (logic 2.884ns (50.291%)  route 2.851ns (49.709%))
+  Logic Levels:           3  (LUT6=1 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.292ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.007ns = ( 15.007 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.486ns
+    Clock Pessimism Removal (CPR):    0.187ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           2.025     3.506    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.602 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.884     5.486    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X2Y9          RAMB18E1                                     r  core/weight_ram/bank[4].memory_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB18_X2Y9          RAMB18E1 (Prop_ramb18e1_CLKBWRCLK_DOBDO[11])
+                                                      2.454     7.940 r  core/weight_ram/bank[4].memory_reg/DOBDO[11]
+                         net (fo=2, routed)           1.726     9.666    core/weight_row[75]
+    SLICE_X61Y45         LUT6 (Prop_lut6_I5_O)        0.124     9.790 r  core/acc_reg_i_85__2/O
+                         net (fo=1, routed)           0.000     9.790    core/acc_reg_i_85__2_n_0
+    SLICE_X61Y45         MUXF7 (Prop_muxf7_I0_O)      0.212    10.002 r  core/acc_reg_i_44/O
+                         net (fo=1, routed)           0.000    10.002    core/weight_ram/acc_reg_23
+    SLICE_X61Y45         MUXF8 (Prop_muxf8_I1_O)      0.094    10.096 r  core/weight_ram/compute[0].mac/acc_reg_i_6/O
+                         net (fo=1, routed)           1.125    11.221    core/scalar/compute[0].mac/B[11]
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/B[11]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                     10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.920    13.331    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.422 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.585    15.007    core/scalar/compute[0].mac/clk100mhz_IBUF_BUFG
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/CLK
+                         clock pessimism              0.187    15.194    
+                         clock uncertainty           -0.035    15.159    
+    DSP48_X1Y27          DSP48E1 (Setup_dsp48e1_CLK_B[11])
+                                                     -3.728    11.431    core/scalar/compute[0].mac/acc_reg
+  -------------------------------------------------------------------
+                         required time                         11.431    
+                         arrival time                         -11.221    
+  -------------------------------------------------------------------
+                         slack                                  0.210    
+
+Slack (MET) :             0.210ns  (required time - arrival time)
+  Source:                 core/weight_ram/bank[4].memory_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/scalar/compute[0].mac/acc_reg/B[15]
+                            (rising edge-triggered cell DSP48E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (board_clock rise@10.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        5.731ns  (logic 2.875ns (50.162%)  route 2.856ns (49.838%))
+  Logic Levels:           3  (LUT6=1 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.292ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.007ns = ( 15.007 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.486ns
+    Clock Pessimism Removal (CPR):    0.187ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           2.025     3.506    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.602 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.884     5.486    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X2Y9          RAMB18E1                                     r  core/weight_ram/bank[4].memory_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB18_X2Y9          RAMB18E1 (Prop_ramb18e1_CLKBWRCLK_DOBDO[15])
+                                                      2.454     7.940 r  core/weight_ram/bank[4].memory_reg/DOBDO[15]
+                         net (fo=4, routed)           1.510     9.450    core/weight_row[79]
+    SLICE_X62Y48         LUT6 (Prop_lut6_I5_O)        0.124     9.574 r  core/acc_reg_i_69__2/O
+                         net (fo=1, routed)           0.000     9.574    core/acc_reg_i_69__2_n_0
+    SLICE_X62Y48         MUXF7 (Prop_muxf7_I0_O)      0.209     9.783 r  core/acc_reg_i_36/O
+                         net (fo=1, routed)           0.000     9.783    core/weight_ram/acc_reg_31
+    SLICE_X62Y48         MUXF8 (Prop_muxf8_I1_O)      0.088     9.871 r  core/weight_ram/compute[0].mac/acc_reg_i_2/O
+                         net (fo=3, routed)           1.346    11.218    core/scalar/compute[0].mac/B[15]
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/B[15]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                     10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.920    13.331    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.422 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.585    15.007    core/scalar/compute[0].mac/clk100mhz_IBUF_BUFG
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/CLK
+                         clock pessimism              0.187    15.194    
+                         clock uncertainty           -0.035    15.159    
+    DSP48_X1Y27          DSP48E1 (Setup_dsp48e1_CLK_B[15])
+                                                     -3.731    11.428    core/scalar/compute[0].mac/acc_reg
+  -------------------------------------------------------------------
+                         required time                         11.428    
+                         arrival time                         -11.218    
+  -------------------------------------------------------------------
+                         slack                                  0.210    
+
+Slack (MET) :             0.232ns  (required time - arrival time)
+  Source:                 core/weight_ram/bank[12].memory_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/scalar/compute[0].mac/acc_reg/B[0]
+                            (rising edge-triggered cell DSP48E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (board_clock rise@10.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        5.763ns  (logic 2.884ns (50.046%)  route 2.879ns (49.954%))
+  Logic Levels:           3  (LUT6=1 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.242ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.007ns = ( 15.007 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.436ns
+    Clock Pessimism Removal (CPR):    0.187ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           2.025     3.506    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.602 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.834     5.436    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X1Y9          RAMB18E1                                     r  core/weight_ram/bank[12].memory_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB18_X1Y9          RAMB18E1 (Prop_ramb18e1_CLKBWRCLK_DOBDO[0])
+                                                      2.454     7.890 r  core/weight_ram/bank[12].memory_reg/DOBDO[0]
+                         net (fo=2, routed)           1.689     9.579    core/weight_row[192]
+    SLICE_X65Y44         LUT6 (Prop_lut6_I3_O)        0.124     9.703 r  core/acc_reg_i_129/O
+                         net (fo=1, routed)           0.000     9.703    core/acc_reg_i_129_n_0
+    SLICE_X65Y44         MUXF7 (Prop_muxf7_I0_O)      0.212     9.915 r  core/acc_reg_i_66__2/O
+                         net (fo=1, routed)           0.000     9.915    core/weight_ram/acc_reg_1
+    SLICE_X65Y44         MUXF8 (Prop_muxf8_I1_O)      0.094    10.009 r  core/weight_ram/compute[0].mac/acc_reg_i_17/O
+                         net (fo=1, routed)           1.190    11.199    core/scalar/compute[0].mac/B[0]
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/B[0]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                     10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000    10.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    11.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.920    13.331    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    13.422 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        1.585    15.007    core/scalar/compute[0].mac/clk100mhz_IBUF_BUFG
+    DSP48_X1Y27          DSP48E1                                      r  core/scalar/compute[0].mac/acc_reg/CLK
+                         clock pessimism              0.187    15.194    
+                         clock uncertainty           -0.035    15.159    
+    DSP48_X1Y27          DSP48E1 (Setup_dsp48e1_CLK_B[0])
+                                                     -3.728    11.431    core/scalar/compute[0].mac/acc_reg
+  -------------------------------------------------------------------
+                         required time                         11.431    
+                         arrival time                         -11.199    
+  -------------------------------------------------------------------
+                         slack                                  0.232    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.115ns  (arrival time - required time)
+  Source:                 protocol/low_byte_reg[0]_rep__0/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/weight_ram/bank[20].memory_reg/DIADI[0]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (board_clock rise@0.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        0.329ns  (logic 0.164ns (49.785%)  route 0.165ns (50.215%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.059ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.116ns
+    Source Clock Delay      (SCD):    1.553ns
+    Clock Pessimism Removal (CPR):    0.504ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.644     0.894    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.920 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.633     1.553    protocol/clk100mhz_IBUF_BUFG
+    SLICE_X62Y40         FDRE                                         r  protocol/low_byte_reg[0]_rep__0/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X62Y40         FDRE (Prop_fdre_C_Q)         0.164     1.717 r  protocol/low_byte_reg[0]_rep__0/Q
+                         net (fo=22, routed)          0.165     1.882    core/weight_ram/wdata[5]
+    RAMB18_X1Y16         RAMB18E1                                     r  core/weight_ram/bank[20].memory_reg/DIADI[0]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.699     1.136    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.165 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.951     2.116    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X1Y16         RAMB18E1                                     r  core/weight_ram/bank[20].memory_reg/CLKARDCLK
+                         clock pessimism             -0.504     1.612    
+    RAMB18_X1Y16         RAMB18E1 (Hold_ramb18e1_CLKARDCLK_DIADI[0])
+                                                      0.155     1.767    core/weight_ram/bank[20].memory_reg
+  -------------------------------------------------------------------
+                         required time                         -1.767    
+                         arrival time                           1.882    
+  -------------------------------------------------------------------
+                         slack                                  0.115    
+
+Slack (MET) :             0.124ns  (arrival time - required time)
+  Source:                 protocol/low_byte_reg[0]_rep__1/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/weight_ram/bank[56].memory_reg/DIADI[0]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (board_clock rise@0.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        0.338ns  (logic 0.141ns (41.737%)  route 0.197ns (58.263%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.058ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.114ns
+    Source Clock Delay      (SCD):    1.552ns
+    Clock Pessimism Removal (CPR):    0.504ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.644     0.894    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.920 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.632     1.552    protocol/clk100mhz_IBUF_BUFG
+    SLICE_X63Y38         FDRE                                         r  protocol/low_byte_reg[0]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X63Y38         FDRE (Prop_fdre_C_Q)         0.141     1.693 r  protocol/low_byte_reg[0]_rep__1/Q
+                         net (fo=22, routed)          0.197     1.890    core/weight_ram/wdata[16]
+    RAMB18_X1Y14         RAMB18E1                                     r  core/weight_ram/bank[56].memory_reg/DIADI[0]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.699     1.136    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.165 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.949     2.114    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X1Y14         RAMB18E1                                     r  core/weight_ram/bank[56].memory_reg/CLKARDCLK
+                         clock pessimism             -0.504     1.610    
+    RAMB18_X1Y14         RAMB18E1 (Hold_ramb18e1_CLKARDCLK_DIADI[0])
+                                                      0.155     1.765    core/weight_ram/bank[56].memory_reg
+  -------------------------------------------------------------------
+                         required time                         -1.765    
+                         arrival time                           1.890    
+  -------------------------------------------------------------------
+                         slack                                  0.124    
+
+Slack (MET) :             0.128ns  (arrival time - required time)
+  Source:                 core/normalize/next_row_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/normalize/row_table_reg/DIADI[12]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (board_clock rise@0.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        0.337ns  (logic 0.141ns (41.804%)  route 0.196ns (58.196%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.054ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.044ns
+    Source Clock Delay      (SCD):    1.489ns
+    Clock Pessimism Removal (CPR):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.644     0.894    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.920 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.570     1.489    core/normalize/clk100mhz_IBUF_BUFG
+    SLICE_X9Y83          FDRE                                         r  core/normalize/next_row_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X9Y83          FDRE (Prop_fdre_C_Q)         0.141     1.630 r  core/normalize/next_row_reg[1]/Q
+                         net (fo=9, routed)           0.196     1.827    core/normalize/next_row_reg_n_0_[1]
+    RAMB18_X0Y32         RAMB18E1                                     r  core/normalize/row_table_reg/DIADI[12]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.699     1.136    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.165 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.879     2.044    core/normalize/clk100mhz_IBUF_BUFG
+    RAMB18_X0Y32         RAMB18E1                                     r  core/normalize/row_table_reg/CLKBWRCLK
+                         clock pessimism             -0.500     1.544    
+    RAMB18_X0Y32         RAMB18E1 (Hold_ramb18e1_CLKBWRCLK_DIADI[12])
+                                                      0.155     1.699    core/normalize/row_table_reg
+  -------------------------------------------------------------------
+                         required time                         -1.699    
+                         arrival time                           1.827    
+  -------------------------------------------------------------------
+                         slack                                  0.128    
+
+Slack (MET) :             0.128ns  (arrival time - required time)
+  Source:                 core/normalize/next_row_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/normalize/row_table_reg/DIADI[13]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (board_clock rise@0.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        0.337ns  (logic 0.141ns (41.804%)  route 0.196ns (58.196%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.054ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.044ns
+    Source Clock Delay      (SCD):    1.489ns
+    Clock Pessimism Removal (CPR):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.644     0.894    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.920 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.570     1.489    core/normalize/clk100mhz_IBUF_BUFG
+    SLICE_X9Y83          FDRE                                         r  core/normalize/next_row_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X9Y83          FDRE (Prop_fdre_C_Q)         0.141     1.630 r  core/normalize/next_row_reg[2]/Q
+                         net (fo=10, routed)          0.196     1.827    core/normalize/next_row_reg_n_0_[2]
+    RAMB18_X0Y32         RAMB18E1                                     r  core/normalize/row_table_reg/DIADI[13]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.699     1.136    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.165 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.879     2.044    core/normalize/clk100mhz_IBUF_BUFG
+    RAMB18_X0Y32         RAMB18E1                                     r  core/normalize/row_table_reg/CLKBWRCLK
+                         clock pessimism             -0.500     1.544    
+    RAMB18_X0Y32         RAMB18E1 (Hold_ramb18e1_CLKBWRCLK_DIADI[13])
+                                                      0.155     1.699    core/normalize/row_table_reg
+  -------------------------------------------------------------------
+                         required time                         -1.699    
+                         arrival time                           1.827    
+  -------------------------------------------------------------------
+                         slack                                  0.128    
+
+Slack (MET) :             0.128ns  (arrival time - required time)
+  Source:                 core/normalize/next_row_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/normalize/row_table_reg/DIADI[14]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (board_clock rise@0.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        0.337ns  (logic 0.141ns (41.804%)  route 0.196ns (58.196%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.054ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.044ns
+    Source Clock Delay      (SCD):    1.489ns
+    Clock Pessimism Removal (CPR):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.644     0.894    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.920 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.570     1.489    core/normalize/clk100mhz_IBUF_BUFG
+    SLICE_X9Y83          FDRE                                         r  core/normalize/next_row_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X9Y83          FDRE (Prop_fdre_C_Q)         0.141     1.630 r  core/normalize/next_row_reg[3]/Q
+                         net (fo=8, routed)           0.196     1.827    core/normalize/next_row_reg_n_0_[3]
+    RAMB18_X0Y32         RAMB18E1                                     r  core/normalize/row_table_reg/DIADI[14]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.699     1.136    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.165 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.879     2.044    core/normalize/clk100mhz_IBUF_BUFG
+    RAMB18_X0Y32         RAMB18E1                                     r  core/normalize/row_table_reg/CLKBWRCLK
+                         clock pessimism             -0.500     1.544    
+    RAMB18_X0Y32         RAMB18E1 (Hold_ramb18e1_CLKBWRCLK_DIADI[14])
+                                                      0.155     1.699    core/normalize/row_table_reg
+  -------------------------------------------------------------------
+                         required time                         -1.699    
+                         arrival time                           1.827    
+  -------------------------------------------------------------------
+                         slack                                  0.128    
+
+Slack (MET) :             0.128ns  (arrival time - required time)
+  Source:                 protocol/low_byte_reg[0]_rep__0/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/weight_ram/bank[24].memory_reg/DIADI[0]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (board_clock rise@0.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        0.343ns  (logic 0.164ns (47.874%)  route 0.179ns (52.126%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.059ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.116ns
+    Source Clock Delay      (SCD):    1.553ns
+    Clock Pessimism Removal (CPR):    0.504ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.644     0.894    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.920 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.633     1.553    protocol/clk100mhz_IBUF_BUFG
+    SLICE_X62Y40         FDRE                                         r  protocol/low_byte_reg[0]_rep__0/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X62Y40         FDRE (Prop_fdre_C_Q)         0.164     1.717 r  protocol/low_byte_reg[0]_rep__0/Q
+                         net (fo=22, routed)          0.179     1.895    core/weight_ram/wdata[5]
+    RAMB18_X1Y17         RAMB18E1                                     r  core/weight_ram/bank[24].memory_reg/DIADI[0]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.699     1.136    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.165 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.951     2.116    core/weight_ram/clk100mhz_IBUF_BUFG
+    RAMB18_X1Y17         RAMB18E1                                     r  core/weight_ram/bank[24].memory_reg/CLKARDCLK
+                         clock pessimism             -0.504     1.612    
+    RAMB18_X1Y17         RAMB18E1 (Hold_ramb18e1_CLKARDCLK_DIADI[0])
+                                                      0.155     1.767    core/weight_ram/bank[24].memory_reg
+  -------------------------------------------------------------------
+                         required time                         -1.767    
+                         arrival time                           1.895    
+  -------------------------------------------------------------------
+                         slack                                  0.128    
+
+Slack (MET) :             0.129ns  (arrival time - required time)
+  Source:                 core/normalize/next_row_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/normalize/row_table_reg/DIADI[15]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (board_clock rise@0.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        0.337ns  (logic 0.141ns (41.804%)  route 0.196ns (58.196%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.053ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.044ns
+    Source Clock Delay      (SCD):    1.490ns
+    Clock Pessimism Removal (CPR):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.644     0.894    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.920 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.571     1.490    core/normalize/clk100mhz_IBUF_BUFG
+    SLICE_X9Y84          FDRE                                         r  core/normalize/next_row_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X9Y84          FDRE (Prop_fdre_C_Q)         0.141     1.631 r  core/normalize/next_row_reg[4]/Q
+                         net (fo=8, routed)           0.196     1.828    core/normalize/next_row_reg_n_0_[4]
+    RAMB18_X0Y32         RAMB18E1                                     r  core/normalize/row_table_reg/DIADI[15]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.699     1.136    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.165 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.879     2.044    core/normalize/clk100mhz_IBUF_BUFG
+    RAMB18_X0Y32         RAMB18E1                                     r  core/normalize/row_table_reg/CLKBWRCLK
+                         clock pessimism             -0.500     1.544    
+    RAMB18_X0Y32         RAMB18E1 (Hold_ramb18e1_CLKBWRCLK_DIADI[15])
+                                                      0.155     1.699    core/normalize/row_table_reg
+  -------------------------------------------------------------------
+                         required time                         -1.699    
+                         arrival time                           1.828    
+  -------------------------------------------------------------------
+                         slack                                  0.129    
+
+Slack (MET) :             0.131ns  (arrival time - required time)
+  Source:                 receiver/sync1_reg/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            receiver/sync2_reg/D
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (board_clock rise@0.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        0.206ns  (logic 0.141ns (68.336%)  route 0.065ns (31.664%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.002ns
+    Source Clock Delay      (SCD):    1.486ns
+    Clock Pessimism Removal (CPR):    0.515ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.644     0.894    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.920 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.567     1.486    receiver/clk100mhz_IBUF_BUFG
+    SLICE_X44Y57         FDRE                                         r  receiver/sync1_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X44Y57         FDRE (Prop_fdre_C_Q)         0.141     1.627 r  receiver/sync1_reg/Q
+                         net (fo=1, routed)           0.065     1.693    receiver/sync1
+    SLICE_X44Y57         FDRE                                         r  receiver/sync2_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.699     1.136    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.165 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.837     2.002    receiver/clk100mhz_IBUF_BUFG
+    SLICE_X44Y57         FDRE                                         r  receiver/sync2_reg/C
+                         clock pessimism             -0.515     1.486    
+    SLICE_X44Y57         FDRE (Hold_fdre_C_D)         0.075     1.561    receiver/sync2_reg
+  -------------------------------------------------------------------
+                         required time                         -1.561    
+                         arrival time                           1.693    
+  -------------------------------------------------------------------
+                         slack                                  0.131    
+
+Slack (MET) :             0.135ns  (arrival time - required time)
+  Source:                 core/normalize/next_row_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/normalize/row_table_reg/DIADI[11]
+                            (rising edge-triggered cell RAMB18E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (board_clock rise@0.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        0.344ns  (logic 0.141ns (40.951%)  route 0.203ns (59.049%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.054ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.044ns
+    Source Clock Delay      (SCD):    1.489ns
+    Clock Pessimism Removal (CPR):    0.500ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.644     0.894    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.920 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.570     1.489    core/normalize/clk100mhz_IBUF_BUFG
+    SLICE_X9Y83          FDRE                                         r  core/normalize/next_row_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X9Y83          FDRE (Prop_fdre_C_Q)         0.141     1.630 r  core/normalize/next_row_reg[0]/Q
+                         net (fo=10, routed)          0.203     1.834    core/normalize/next_row_reg_n_0_[0]
+    RAMB18_X0Y32         RAMB18E1                                     r  core/normalize/row_table_reg/DIADI[11]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.699     1.136    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.165 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.879     2.044    core/normalize/clk100mhz_IBUF_BUFG
+    RAMB18_X0Y32         RAMB18E1                                     r  core/normalize/row_table_reg/CLKBWRCLK
+                         clock pessimism             -0.500     1.544    
+    RAMB18_X0Y32         RAMB18E1 (Hold_ramb18e1_CLKBWRCLK_DIADI[11])
+                                                      0.155     1.699    core/normalize/row_table_reg
+  -------------------------------------------------------------------
+                         required time                         -1.699    
+                         arrival time                           1.834    
+  -------------------------------------------------------------------
+                         slack                                  0.135    
+
+Slack (MET) :             0.137ns  (arrival time - required time)
+  Source:                 protocol/bias_buffer_reg[29]/C
+                            (rising edge-triggered cell FDRE clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            core/bias_ram/bank[3].memory_reg/DIADI[21]
+                            (rising edge-triggered cell RAMB36E1 clocked by board_clock  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             board_clock
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (board_clock rise@0.000ns - board_clock rise@0.000ns)
+  Data Path Delay:        0.604ns  (logic 0.164ns (27.170%)  route 0.440ns (72.830%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.311ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.046ns
+    Source Clock Delay      (SCD):    1.484ns
+    Clock Pessimism Removal (CPR):    0.250ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.644     0.894    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.920 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.565     1.484    protocol/clk100mhz_IBUF_BUFG
+    SLICE_X46Y59         FDRE                                         r  protocol/bias_buffer_reg[29]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X46Y59         FDRE (Prop_fdre_C_Q)         0.164     1.648 r  protocol/bias_buffer_reg[29]/Q
+                         net (fo=9, routed)           0.440     2.088    core/bias_ram/wdata[21]
+    RAMB36_X1Y11         RAMB36E1                                     r  core/bias_ram/bank[3].memory_reg/DIADI[21]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock board_clock rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk100mhz (IN)
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           0.699     1.136    clk100mhz_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.165 r  clk100mhz_IBUF_BUFG_inst/O
+                         net (fo=3033, routed)        0.881     2.046    core/bias_ram/clk100mhz_IBUF_BUFG
+    RAMB36_X1Y11         RAMB36E1                                     r  core/bias_ram/bank[3].memory_reg/CLKBWRCLK
+                         clock pessimism             -0.250     1.796    
+    RAMB36_X1Y11         RAMB36E1 (Hold_ramb36e1_CLKBWRCLK_DIADI[21])
+                                                      0.155     1.951    core/bias_ram/bank[3].memory_reg
+  -------------------------------------------------------------------
+                         required time                         -1.951    
+                         arrival time                           2.088    
+  -------------------------------------------------------------------
+                         slack                                  0.137    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         board_clock
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { clk100mhz }
+
+Check Type        Corner  Lib Pin      Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location       Pin
+Min Period        n/a     DSP48E1/CLK  n/a            3.884         10.000      6.116      DSP48_X1Y19    core/dense/compute[0].products_reg[3]/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            3.884         10.000      6.116      DSP48_X0Y23    core/dense/compute[2].products_reg[3]/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            3.884         10.000      6.116      DSP48_X1Y11    core/dense/compute[3].products_reg[7]/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            3.884         10.000      6.116      DSP48_X2Y16    core/dense/compute[4].products_reg[3]/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            3.884         10.000      6.116      DSP48_X2Y8     core/dense/compute[5].products_reg[3]/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            3.884         10.000      6.116      DSP48_X1Y23    core/dense/compute[6].products_reg[3]/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            3.884         10.000      6.116      DSP48_X2Y20    core/dense/compute[6].products_reg[7]/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            3.884         10.000      6.116      DSP48_X0Y19    core/dense/compute[7].products_reg[3]/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            3.884         10.000      6.116      DSP48_X0Y38    core/normalize/p_0_out/CLK
+Min Period        n/a     DSP48E1/CLK  n/a            3.687         10.000      6.313      DSP48_X1Y33    core/dense/compute[0].products_reg[7]/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMA/CLK
+Low Pulse Width   Fast    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMA/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMB/CLK
+Low Pulse Width   Fast    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMB/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMC/CLK
+Low Pulse Width   Fast    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMC/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMD/CLK
+Low Pulse Width   Fast    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMD/CLK
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X10Y111  core/normalize/degrees_reg_r1_0_63_3_5/RAMA/CLK
+Low Pulse Width   Fast    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X10Y111  core/normalize/degrees_reg_r1_0_63_3_5/RAMA/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMA/CLK
+High Pulse Width  Fast    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMA/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMB/CLK
+High Pulse Width  Fast    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMB/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMC/CLK
+High Pulse Width  Fast    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMC/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMD/CLK
+High Pulse Width  Fast    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X12Y110  core/normalize/degrees_reg_r1_0_63_0_2/RAMD/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X10Y111  core/normalize/degrees_reg_r1_0_63_3_5/RAMA/CLK
+High Pulse Width  Fast    RAMD64E/CLK  n/a            1.250         5.000       3.750      SLICE_X10Y111  core/normalize/degrees_reg_r1_0_63_3_5/RAMA/CLK
+
+
+

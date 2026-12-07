@@ -1,0 +1,34 @@
+{
+  "v1": {
+    "total_w": 0.231,
+    "dynamic_w": 0.13,
+    "static_w": 0.101,
+    "median_us": 937.71,
+    "energy_uj": 216.61101000000002,
+    "dynamic_energy_uj": 121.90230000000001
+  },
+  "v2": {
+    "total_w": 0.338,
+    "dynamic_w": 0.236,
+    "static_w": 0.102,
+    "median_us": 215.1,
+    "energy_uj": 72.7038,
+    "dynamic_energy_uj": 50.7636
+  },
+  "v3": {
+    "total_w": 0.554,
+    "dynamic_w": 0.451,
+    "static_w": 0.103,
+    "median_us": 103.11,
+    "energy_uj": 57.12294000000001,
+    "dynamic_energy_uj": 46.502610000000004
+  },
+  "v4": {
+    "total_w": 0.65,
+    "dynamic_w": 0.546,
+    "static_w": 0.104,
+    "median_us": 74.04,
+    "energy_uj": 48.126000000000005,
+    "dynamic_energy_uj": 40.42584000000001
+  }
+}

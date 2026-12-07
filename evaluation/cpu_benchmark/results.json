@@ -1,0 +1,56 @@
+{
+  "machine": {
+    "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+    "logical_cores": 8,
+    "torch": "2.9.1+cpu",
+    "python": "3.13.0"
+  },
+  "ethanol": {
+    "pyg_1thr": {
+      "median_us": 977.7,
+      "p10_us": 667.99,
+      "p90_us": 1265.53,
+      "mean_us": 973.8710500000001
+    },
+    "dense_1thr": {
+      "median_us": 215.8,
+      "p10_us": 140.79000000000002,
+      "p90_us": 296.40999999999997,
+      "mean_us": 220.43145
+    },
+    "pyg_8thr": {
+      "median_us": 1128.8000000000002,
+      "p10_us": 872.6500000000001,
+      "p90_us": 1664.7,
+      "mean_us": 1239.35275
+    },
+    "dense_8thr": {
+      "median_us": 229.7,
+      "p10_us": 186.29000000000002,
+      "p90_us": 403.56000000000006,
+      "mean_us": 300.00640000000004
+    }
+  },
+  "test_sample_bs1_1thr": {
+    "molecules": 1000,
+    "atoms_median": 18.0,
+    "atoms_min": 8,
+    "atoms_max": 27,
+    "pyg_median_us": 1149.625,
+    "dense_median_us": 231.72500000000002
+  },
+  "test_set_bs256": {
+    "molecules": 13058,
+    "threads": 8,
+    "total_s": 0.745361499954015,
+    "per_molecule_us": 57.080831670547944
+  },
+  "fpga_compute_us": {
+    "ethanol (CCO, 9 atoms)": {
+      "v1": 485.74,
+      "v2": 111.07000000000001,
+      "v3": 57.769999999999996,
+      "v4": 41.16
+    }
+  }
+}
